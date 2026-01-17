@@ -1,0 +1,16 @@
+html {
+    background-color: #19f;
+}
+.loadingwheel {
+   animation: rotation 3s infinite linear;
+   transform-origin: 50% 50%;
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

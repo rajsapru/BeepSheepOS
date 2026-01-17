@@ -1,0 +1,20 @@
+html {
+    background-image: url("/lib/bbpshpos/wallpaper/1.png");
+}
+.sidebar {
+    background-color: #ffffff;
+    width: 100%;
+    height: 50px;
+    border-radius: 15px;
+    display: flex;
+}
+.sidebar .showdesktop {
+    padding: 12px;
+    width: 5px;
+    height: 5px;
+}
+.sidebar .chrome {
+    padding: 12px;
+    width: 5px;
+    height: 5px;
+}
